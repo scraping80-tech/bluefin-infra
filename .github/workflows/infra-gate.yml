@@ -26,6 +26,9 @@ jobs:
         with:
           fetch-depth: 0
       - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install python-hcl2==8.2.0
       - name: Estimate the monthly cost
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
