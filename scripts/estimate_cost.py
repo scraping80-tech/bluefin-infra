@@ -24,8 +24,8 @@ def monthly_cost(resources, pricing):
       for raw_name, body in named.items():
         name = value(raw_name)
         if kind == "aws_instance":
-          size =value(body["instance_type"])
-          count - int(value(body.get("count", 1)))
+          size = value(body["instance_type"])
+          count = int(value(body.get("count", 1)))
         elif kind == "aws_db_instance":
           size = value(body["instance_class"])
           count = 1
