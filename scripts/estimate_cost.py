@@ -9,11 +9,11 @@ PRICING_FILE = "infra/pricing.json"
 def value(raw):
   """ The aprser may hand back a one-item list, and keeps the quotes on strings."""
 
-if isinstance(raw,list):
-  raw = raw[0]
-if isinstance(raw, str):
-  raw = raw.strip('"')
-return raw
+  if isinstance(raw,list):
+    raw = raw[0]
+  if isinstance(raw, str):
+    raw = raw.strip('"')
+  return raw
 
 def monthly_cost(resources, pricing):
   rows = []
