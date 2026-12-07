@@ -53,7 +53,7 @@ previous = base_cost(args.base)
 print("| resource | size | count | monthly |")
 print("|---|---|---|---|")
 for name, size, count, cost in rows: 
-  print(f"| {name} | {size} | {count} | ${count:.2f} |")
+  print(f"| {name} | {size} | {count} | ${cost:.2f} |")
 print(f"\nPrevious: ${previous:.2f} Current: ${current:.2f} Change: ${current - previous:+.2f}")
 if current > BUDGET:
   print(f"FAIL: ${current:.2f} exceeds the ${BUDGET:.2f} monthly budget")
