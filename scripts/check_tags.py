@@ -18,7 +18,7 @@ for block in hcl2.loads(TF_FILE.read_text()).get("resource", []):
         violations.append(f"{kind}.{name}: missing {', '.join(missing)}")
         
 if violations:
-    print("Tag violations:")
+  print("Tag violations:")
   for violation in violations:
     print(f"-{violations}")
   sys.exit(1)
